@@ -1,6 +1,6 @@
 import 'dart:math' show Random;
-import 'package:flutter/material.dart';
 import 'package:inherited_stream/inherited_stream.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rxdart/rxdart.dart';
 
 void main() => runApp(const MyApp());

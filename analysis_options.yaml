@@ -4,6 +4,8 @@ analyzer:
     implicit-dynamic: false
   errors:
     close_sinks: ignore
+  exclude:
+    - build/**
 
 linter:
   rules:
